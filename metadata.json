@@ -1,0 +1,8 @@
+{
+  "name": "OmniNexus AI",
+  "description": "A production-ready all-in-one AI platform that orchestrates multiple models to deliver the single best synthesized answer.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
